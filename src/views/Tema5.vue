@@ -14,7 +14,7 @@
       .row.justify-content-center.z-2.mb-3
         .col-lg-10.p-4.drop-shadow(data-aos="fade-down")
           div.banner-text.shadow
-            p.mb-0 Se denomina cuenta huésped al resumen de las operaciones que se realizan durante el día, detallando número de habitación o folio, monto del movimiento y su origen, es decir en dónde se realizó y si fue débito o crédito.
+            p.mb-0 Se denomina cuenta huésped al resumen de las operaciones que se realizan durante el día, detallando número de habitación o folio, monto del movimiento y su origen, es decir dónde se realizó y si fue débito o crédito.
 
     .row.justify-content-center.mb-4
       .col-md-8.col-lg-6
@@ -54,7 +54,7 @@
             h4.mb-3.text-start Créditos
             p.mb-0.text-start.text-custom Relaciona los descargos a la cuenta huésped como efecto de la cancelación de facturas, considerando básicamente efectivo, tarjetas de crédito o débito, divisas y particulares. Las columnas de descuento y depósito aplican como crédito al aplicarles dichas situaciones. (Scheel, 1992).
 
-    p.mb-4.mb-lg-5 Cuando el hotel cuenta con un sistema de administración, PMS, esté hace el cálculo automático de los saldos de la cuenta huésped y genera un reporte de auditoría que detalla el balance. 
+    p.mb-4.mb-lg-5 Cuando el hotel cuenta con un sistema de administración, PMS, este hace el cálculo automático de los saldos de la cuenta huésped y genera un reporte de auditoría que detalla el balance.
 
     .bg-title.p-3.rounded-5.pe-5.mb-4(data-aos="fade-down-right")
       h5.mb-0 Tipos de cargos
@@ -75,21 +75,16 @@
         LineaTiempoD.color-primario.variante-secundario
           .row(numero="1" titulo="Abonos")
             .col-auto
-              p.mb-0 Un abono hace referencia al pago que registra un huésped para disminuir el saldo de la cuenta a su cargo, es decir que, si el monto adeudado es superior al pagado, se genera este tipo de movimiento.
+              p.mb-0 Un abono hace referencia al pago que registra un huésped para disminuir el saldo de la cuenta a su cargo, es decir que si el monto adeudado es superior al pagado, se genera este tipo de movimiento.
           .row(numero="2" titulo="Anticipos")
             .col-auto
               p.mb-0 El anticipo es una cantidad de dinero que el huésped entrega al hotel antes de iniciar su estancia y que luego se aplicará a la cuenta del huésped.
           .row(numero="3" titulo="Depósitos")
             .col-auto
               p.mb-0 Estos corresponden a dineros dejados por el huésped en prenda por el préstamo de un servicio. Este dinero posteriormente se devuelve al huésped, por tanto, no se registra en el movimiento de la cuenta del huésped. Solo se entrega un comprobante de recibo de estos y los valores se depositan en una caja segura.
-          .row(numero="4" titulo="Anticipos")
+          .row(numero="4" titulo="<em>Paid Out</em>")
             .col-auto
-              p.mb-0 El anticipo es una cantidad de dinero que el huésped entrega al hotel antes de iniciar su estancia y que luego se aplicará a la cuenta del huésped.
-          .row(numero="5" titulo="<em>Paid Out</em>")
-            .col-auto
-              p.mb-0 Es el desembolso realizado por caja de recepción para cubrir un servicio externo que el huésped autoriza le sea cargado a su cuenta y por lo tanto afecta el balance del cajero en turno. Generalmente los hoteles aplican un cargo adicional a título de comisión por este servicio, sobre el cual se cobra IVA por ser un ingreso para el hotel, si se da este caso:
-          .row(numero="6" titulo="Registro de <em>Paid Out</em>")
-            .col-auto
+              p.mb-4 Es el desembolso realizado por caja de recepción para cubrir un servicio externo que el huésped autoriza le sea cargado a su cuenta y por lo tanto afecta el balance del cajero en turno. Generalmente los hoteles aplican un cargo adicional a título de comisión por este servicio, sobre el cual se cobra IVA por ser un ingreso para el hotel, si se da este caso:
               .titulo-sexto.color-acento-contenido
                 h5 Tabla 3.
                 span Registro de Paid Out
@@ -109,21 +104,18 @@
                     tr(style="background-color: #FFFFFF")
                       td(colspan="2") Total a cargo del huésped
                       td $ 22.380
-          .row(numero="7" titulo="Avance en efectivo")
+          .row(numero="5" titulo="Avance en efectivo")
             .col-auto
               p.mb-0 Es un préstamo que se hace al huésped con cargo a su cuenta y obedece a necesidades externas a los servicios prestados por el hotel. En muchas ocasiones este servicio se presta contra un pago inmediato, por ello, si se cuenta con PMS debe hacerse en una ventana diferente a la que soporta los demás cargos, con el fin de cerrar esa venta al momento.
-          .row(numero="4" titulo="Devoluciones")
+          .row(numero="6" titulo="Devoluciones")
             .col-auto
-              p.mb-0 Se presentan cuando es necesario retirar dinero de la caja de recepción para retornar al huésped un dinero sobrante, ya sea porque su anticipo sigue superando el saldo a pagar o porque hace el pago en moneda extranjera y no es posible tener un valor exacto teniendo en cuenta la tasa de cambio.
-
-    .row.justify-content-center.align-items-center.z-2.mb-5
-      .col-xl-10
-        .titulo-sexto.color-acento-contenido.mb-4
-          h5 Figura 2.
-          span Caso de devoluciones
-        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema4/6-mob.svg", alt="Dos ejemplos de devolución de anticipos en un hotel.")
-        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema4/6.svg", alt="Dos ejemplos de devolución de anticipos en un hotel.")
-        figcaption Nota. SENA, (2021).
+              p.mb-4 Se presentan cuando es necesario retirar dinero de la caja de recepción para retornar al huésped un dinero sobrante, ya sea porque su anticipo sigue superando el saldo a pagar o porque hace el pago en moneda extranjera y no es posible tener un valor exacto teniendo en cuenta la tasa de cambio.
+              .titulo-sexto.color-acento-contenido.mb-4
+                h5 Figura 2.
+                span Caso de devoluciones
+              img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema4/6-mob.svg", alt="Dos ejemplos de devolución de anticipos en un hotel.")
+              img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema4/6.svg", alt="Dos ejemplos de devolución de anticipos en un hotel.")
+              figcaption Nota. SENA, (2026).
 
     AcordionA(tipo="a" clase-tarjeta="tarjeta bg-terciario-t5").mb-5
       .row.justify-content-center.align-items-center(titulo="Documentos de soporte")
@@ -145,6 +137,9 @@
           p.mb-0 Transferencias de naturaleza débito (cargos asumidos de otras cuentas).
           p.mb-0 Cargos por consumos en negocios con los cuales el hotel mantenga convenios comerciales.
           p.mb-0 Los cargos por servicios de alojamiento, que se realizan en la auditoría nocturna se soportan en el contrato de alojamiento.
+          p.mb-0 Cargo por servicio de habitación. 
+          p.mb-0 Cargo por el impuesto a las ventas (IVA). 
+          p.mb-0 Cargo por el seguro hotelero. 
         .col-sm-8.col-lg-4.col-xl-3
           figure
             img(src="@/assets/curso/tema5/7.png", alt="")

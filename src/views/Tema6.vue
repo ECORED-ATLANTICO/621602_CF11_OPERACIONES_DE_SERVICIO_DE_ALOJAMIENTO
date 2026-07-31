@@ -157,16 +157,11 @@
     .bg-title.p-3.rounded-5.pe-5.mb-4(data-aos="fade-down-right")
       h5.mb-0 Facturación electrónica
 
-    p.mb-4.mb-lg-5 La implementación de esta modalidad de facturación es reciente en nuestro país y la administración de impuestos y aduanas nacionales (DIAN) tiene dentro de su plan, dejarlo como único sistema válido de facturación. Estas son las Leyes, Decretos y resoluciones que la reglamentan.
+    p La facturación electrónica es el mecanismo de facturación establecido por la Dirección de Impuestos y Aduanas Nacionales (DIAN) para documentar las operaciones de venta de bienes y prestación de servicios. Actualmente, constituye el sistema obligatorio para la mayoría de los sujetos obligados a facturar, de conformidad con la normativa tributaria vigente. 
+    p.mb-4 En Colombia, la facturación electrónica se encuentra regulada, entre otras disposiciones, por los artículos 615, 616-1 y 617 del Estatuto Tributario, el Decreto 1625 de 2016 (modificado por el Decreto 358 de 2020) y las resoluciones expedidas por la DIAN que reglamentan el Sistema de Facturación Electrónica. 
 
     .p-4.bg-secundario-s10.rounded-4.mb-5
-      .row.justify-content-center.align-items-center
-        .col-lg-10
-          p El artículo 26 de la Ley 962 de 2005 (Racionalización de trámites) define que la factura electrónica podrá expedirse, aceptarse, archivarse usando cualquier tipo de tecnología disponible, garantizando la autenticidad e integridad desde su expedición y durante todo el tiempo de conservación, aplicando el principio de neutralidad tecnológica. El Estatuto Tributario maneja los siguientes artículos sobre facturación electrónica:
-        .col-lg-2.col-md-3.col-12.d-flex.justify-content-center
-          a.boton.color-acento-botones.my-2(:href="obtenerLink('/downloads/factura_electronica.pdf')" target="_blank")
-            span Descargar
-            i.fas.fa-file-download
+        p.mb-0 La facturación electrónica en Colombia se encuentra regulada por el Estatuto Tributario, el Decreto 1625 de 2016, modificado por el Decreto 358 de 2020, y las Resoluciones expedidas por la DIAN, entre ellas la Resolución 000042 de 2020 y sus modificaciones, las cuales establecen las condiciones técnicas, operativas y los requisitos para la expedición, validación y conservación de la factura electrónica. La Ley 962 de 2005 constituye un antecedente normativo en materia de uso de medios electrónicos, pero el régimen vigente se desarrolla principalmente a través de la normativa tributaria y reglamentaria actual. 
 
     .bg-title.p-3.rounded-5.pe-5.mb-5(data-aos="fade-down-right")
       h5.mb-0 Folios maestros

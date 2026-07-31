@@ -304,7 +304,9 @@ figcaption, caption
 
 .linea-tiempo-d__item
   .linea-tiempo-d__item__content__title
-    height: 50px
+    height: auto
+    padding: 10px 0
+
   .linea-tiempo-d__item__number
     background-color: #D7E4FB
   .linea-tiempo-d__item__content
@@ -318,10 +320,6 @@ figcaption, caption
       background-color: $color-acento-contenido-a5
 
 .linea-tiempo-d
-  table
-    min-width: 200px
-    overflow-x: scroll
-    
   &.variante-secundario
     .linea-tiempo-d__item
       &.row.linea-tiempo-d__item--selected
@@ -440,3 +438,5 @@ ul.checklist
   font-size: 0.85em
   @media screen and (min-width: 1280px)
     font-size: 1em
+
+.linea-tiempo-d__item .linea-tiempo-d__item__content__title

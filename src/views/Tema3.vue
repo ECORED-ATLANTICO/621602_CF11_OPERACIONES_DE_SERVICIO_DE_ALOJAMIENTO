@@ -24,7 +24,7 @@
               figure
                 img.mb-4.mb-lg-0.w-170(src="@/assets/curso/tema3/2.png", alt="" data-aos="zoom-in-down")
             .col-lg-9
-              p #[strong Recuerda que:]
+              p #[strong Recuerde que:]
               p En los establecimientos de alojamiento se manejan grandes cifras que pueden ser cuantiosas, por lo que el empleado debe tener un alto grado de responsabilidad.
               p.mb-0 A continuación, mencionamos algunas de las políticas más comunes del manejo de caja.
 
@@ -62,8 +62,8 @@
               p Solicitar al software de gestión (PMS) un reporte de caja, que nos indique el valor que debemos tener en ese momento. Si no se cuenta con sistema PMS, basta con sumar los valores de la planilla de control.
             li
               p Al finalizar y comparar los valores físicos, con los controles tendremos un resultado que puede tener las siguientes conclusiones.
-          p El arqueo contable es correcto: si arqueo físico coinciden.
-          p El arqueo contable es incorrecto si el arqueo físico NO coinciden.
+          p El arqueo contable es correcto: si arqueo físico coincide.
+          p El arqueo contable es incorrecto si el arqueo físico No coincide.
           p El resultado incorrecto puede deberse a:
           p.mb-0 Una falta real de dinero: se dio mal un cambio, hubo una sustracción de este.
           p.mb-0 Un registro errado del PMS: se recibió un pago en tarjeta y se registró como efectivo.

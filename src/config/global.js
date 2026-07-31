@@ -83,7 +83,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/621602_CF11_DU.zip',
+        download: 'downloads/621602_CF11_DU.pdf',
       },
       {
         icono: 'fas fa-download',
@@ -118,49 +118,37 @@ export default {
       significado:
         'utilidad o el beneficio que rinde algo o lo que de ello se cobra.',
     },
-    {
-      termino: 'Tela género',
-      significado:
-        'tela conocida como alegro o microfibra, es un textil suave y ancho.',
-    },
   ],
   referencias: [
     {
       referencia:
-        'Actualícese. (2018). <em>Beneficio tributario para hoteles en municipios con menos de 200.000 habitantes no necesita decreto</em>. Actualícese.',
+        'Congreso de la República de Colombia. (1989). <em>Estatuto Tributario (Decreto 624 de 1989)</em>',
       link:
-        'https://actualicese.com/beneficio-tributario-para-hoteles-en-municipios-con-menos-de-200-000-habitantes-no-necesita-decreto/',
+        'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6533 ',
     },
     {
       referencia:
-        'DECRETO 2755 DE 2003. [Ministro del Interior y de Justicia de la República de Colombia]. Por medio del cual de reglamenta el artículo 207-2 del Estatuto Tributario. Artículo 10. Septiembre 30 de 2003. (Colombia)',
-      link: '',
+        'Congreso de la República de Colombia. (2020). Ley 2068 de 2020. <em>Por la cual se modifica la Ley General de Turismo y se dictan otras disposiciones</em>.',
+      link:
+        'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=172558',
     },
     {
-      referencia: 'DIAN. (s.f.). <em>Obligados a facturar</em>. Impuestos.',
+      referencia:
+        'Dirección de Impuestos y Aduanas Nacionales (DIAN). (2020). Resolución 000042 de 2020. <em>Por la cual se desarrollan los sistemas de facturación, los proveedores tecnológicos, el registro de la factura electrónica de venta como título valor, se expide el anexo técnico de factura electrónica de venta y se dictan otras disposiciones</em>.',
+      link:
+        'https://normograma.dian.gov.co/dian/compilacion/docs/resolucion_dian_0042_2020.htm',
+    },
+    {
+      referencia:
+        'Dirección de Impuestos y Aduanas Nacionales (DIAN). (2021). Resolución 000167 de 2021. <em>Por la cual se modifica la Resolución 000042 de 2020 y se desarrollan aspectos relacionados con el sistema de facturación electrónica</em>.',
+      link:
+        'https://normograma.dian.gov.co/dian/compilacion/docs/resolucion_dian_0167_2021.htm',
+    },
+    {
+      referencia:
+        'Dirección de Impuestos y Aduanas Nacionales (DIAN). (s. f.). <em>Obligados a facturar</em>.',
       link:
         'https://www.dian.gov.co/impuestos/sociedades/Paginas/obligadosfacturar.aspx',
-    },
-    {
-      referencia:
-        'Gerencie.com. (2020). <em>Requisitos de la factura de venta</em>. Gerencie.com.',
-      link: 'https://www.gerencie.com/requisitos-de-la-factura.html',
-    },
-    {
-      referencia:
-        'Ministerio de Hacienda. (2016). <em>Tabla IVA Canasta familiar</em>. DIAN.',
-      link:
-        'https://www.dian.gov.co/impuestos/Reforma%20Tributaria%20Estructural/Listado%20completo%20IVA%20Canasta%20Familiar.pdf',
-    },
-    {
-      referencia:
-        'Peña, A. (2010). <em>Contabilidad hotelera, de restaurantes y de gestión</em>. Cartagena: Universidad Libre.',
-      link: '',
-    },
-    {
-      referencia:
-        'Scheel, A. (1992). <em>Control de alojamiento y contabilidad de huéspedes</em>. Bogotá: Edinter.',
-      link: '',
     },
   ],
   creditos: [
