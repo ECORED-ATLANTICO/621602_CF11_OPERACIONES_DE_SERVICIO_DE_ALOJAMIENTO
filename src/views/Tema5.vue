@@ -68,11 +68,11 @@
           img(data-aos="fade-down-right", src="@/assets/curso/tema5/4.png", alt="")
     
     .row.justify-content-center.align-items-center.mb-5
-      .col-sm-10.col-lg-5.d-none.d-xl-block
+      .col-sm-10.col-lg-4.d-none.d-xl-block
         figure
           img.mb-4.mb-lg-0(src="@/assets/curso/tema5/5.png", alt="" data-aos="zoom-in-down")
-      .col-xl-7
-        LineaTiempoD.color-primario.variante-secundario
+      .col-xl-8
+        LineaTiempoD.color-primario.variante-secundario.with-table.with-table--custom
           .row(numero="1" titulo="Abonos")
             .col-auto
               p.mb-0 Un abono hace referencia al pago que registra un huésped para disminuir el saldo de la cuenta a su cargo, es decir que si el monto adeudado es superior al pagado, se genera este tipo de movimiento.

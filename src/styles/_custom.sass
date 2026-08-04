@@ -439,4 +439,18 @@ ul.checklist
   @media screen and (min-width: 1280px)
     font-size: 1em
 
-.linea-tiempo-d__item .linea-tiempo-d__item__content__title
+.with-table .linea-tiempo-d__item:has(.tabla-a)
+  .col
+    max-width: 81% !important
+  @media screen and (min-width: 400px)
+    .col
+      max-width: 84% !important
+  @media screen and (min-width: 480px)
+    .col
+      max-width: 87% !important
+  @media screen and (min-width: 768px)
+    .col
+      max-width: 90% !important
+  @media screen and (min-width: 991px)
+    .col
+      max-width: unset !important

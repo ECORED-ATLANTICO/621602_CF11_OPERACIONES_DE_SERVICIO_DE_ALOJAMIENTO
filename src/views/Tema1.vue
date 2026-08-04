@@ -14,7 +14,7 @@
       .row.justify-content-center.z-2.mb-3
         .col-lg-10.p-4.drop-shadow(data-aos="fade-down")
           div.banner-text.shadow
-            p.mb-0 La industria turística y hotelera ha pasado por varios periodos de crisis o bonanzas, acorde con esto, se han promulgado normas específicas desde un marco normativo tributario. En general, un negocio hotelero está obligado a pagar impuestos nacionales (Impuesto al Valor Agregado - IVA, e Impuesto sobre la renta) Impuestos departamentales (Impuesto Nacional al Consumo (INC) Impuestos locales (Industria y Comercio - ICA) y en algunos lugares, sobretasas a la explotación turística y hotelera. Conozcamos sobre ellos.
+            p.mb-0 La industria turística y hotelera ha pasado por varios periodos de crisis o bonanzas, acorde con esto, se han promulgado normas específicas desde un marco normativo tributario. En general, un negocio hotelero está obligado a pagar impuestos nacionales (Impuesto al Valor Agregado - IVA e Impuesto sobre la renta) Impuestos departamentales, Impuesto Nacional al Consumo (INC) Impuestos locales (Industria y Comercio - ICA) y en algunos lugares, sobretasas a la explotación turística y hotelera. Conozcamos sobre ellos.
 
     .bg-title.p-3.rounded-5.pe-5.mb-4(data-aos="fade-down-right")
       h5.mb-0 Impuesto al Valor Agregado (IVA)
@@ -27,7 +27,7 @@
         p El impuesto al valor agregado o impuesto a las ventas, IVA es un gravamen que se cobra cuando los colombianos compran un producto o pagan un servicio. Para este impuesto existe una tarifa general del 19 % que se aplica a bienes y servicios, los cuales pueden ser gravados, excluidos o exentos. Tributariamente, a este impuesto se da la categoría de impuesto indirecto, porque se liquida sobre los costos de producción y sobre las ventas de la empresa, tiene una característica especial: es un impuesto plurifásico o en cascada, esto quiere decir que grava de manera sucesiva las ventas en todas las fases del proceso productivo, desde la producción hasta el consumo final, y es descontable entre dichas fases.
         p.mb-0 Para comprender mejor el funcionamiento de este impuesto y su aplicación en la operación hotelera, analicemos el siguiente ejemplo práctico:
 
-    LineaTiempoD.color-primario.variante-secundario.mb-4
+    LineaTiempoD.color-primario.variante-secundario.mb-4.with-table
       .row.align-items-center.justify-content-center(numero="a" titulo="Cálculo del IVA sobre la venta de una tela")
         .col-lg-9
           p Un comerciante de telas vende el metro de tela genero a $9.100 y aplica el 19 % del IVA.
@@ -138,7 +138,7 @@
       .row.justify-content-center.align-items-center(titulo="Tarifa del Impuesto Nacional al Consumo (INC) 16 %")
         .col-sm-10.col-lg-8.col-xl-8.mb-4.mb-lg-0
           p Vehículos automóviles de tipo familiar, camperos y <em>pick-up</em> cuyo valor FOB (o el equivalente del valor FOB) sea igual o superior a USD $30.000, incluyendo sus accesorios. 
-          p Motocicletas con motor de émbolo (pistón) alternativo de cilindraje superior a 200 c.c.
+          p Globos, dirigibles, planeadores y demás aeronaves no propulsadas con motor, de uso privado. 
           p.mb-4.mb-lg-0 Aeronaves (como helicópteros y aviones), vehículos espaciales (incluidos los satélites), sus vehículos de lanzamiento y vehículos suborbitales, de uso privado. 
         .col-sm-8.col-lg-4.col-xl-3
           figure
@@ -147,10 +147,9 @@
         .col-sm-10.col-lg-8.col-xl-8.mb-4.mb-lg-0
           p Vehículos automóviles de tipo familiar y los camperos cuyo valor FOB (o el equivalente del valor FOB) sea menor de USD $30.000, incluyendo sus accesorios.
           p <em>Pick-up</em> cuyo valor FOB (o el equivalente del valor FOB) sea inferior a USD $30.000, incluyendo sus accesorios.  
-          p Motocicletas con motor de émbolo alternativo de cilindrada mayor a 200 c.c.
-          p Yates y otras embarcaciones o barcos de recreo o uso deportivo, incluyendo botes de remo y canoas.
-          p Servicios de comidas y bebidas en restaurantes y bares.
-          p.mb-4.mb-lg-0 Nota: este impuesto no es aplicable a las actividades de expendio de bebidas y comidas bajo franquicias.
+          p Motocicletas con motor de émbolo (pistón) alternativo de cilindrada superior a 200 c.c. de conformidad con la clasificación establecida en el Estatuto Tributario.  
+          p Yates y demás embarcaciones o barcos de recreo o deporte, incluidos botes de remo y canoas.
+          p.mb-4.mb-lg-0 Servicios de comidas y bebidas en restaurantes y bares.
         .col-sm-8.col-lg-4.col-xl-3
           figure
             img(src="@/assets/curso/tema1/9.png", alt="")
@@ -188,7 +187,7 @@
     .row.justify-content-center.align-items-stretch.mb-4
       .col-lg-6.mb-3.mb-lg-0
         .bg-img.bg-img--10.rounded-4.p-4.h-100
-          p.mb-0 La tarifa general del impuesto de renta es de 31 % para el año 2021 (ingresos del año 2020). En el caso del impuesto de renta hay también algunas tarifas diferenciales y algunas rentas exentas.
+          p.mb-0 La tarifa general del impuesto sobre la renta se determina de conformidad con lo establecido en la normativa tributaria vigente. En el caso del impuesto sobre la renta también existen tarifas diferenciales y rentas exentas, cuya aplicación depende del tipo de contribuyente y de las disposiciones legales aplicables.
       .col-lg-6.mb-3.mb-lg-0
         .bg-img.bg-img--10.rounded-4.p-4.h-100
           p.mb-0 Podemos mencionar que los hoteles que construyan o remodelen tendrán una tarifa de renta especial.
