@@ -27,13 +27,8 @@
         p Esta operación le será de gran ayuda, en la gestión de grupos. Simplificando grandes series de sumatorias, es también la base de la correcta aplicación de los descuentos expresados en porcentaje, cuya notación corresponde a un valor el cual se multiplica por un %. 
         p.mb-0 Esta operación será su principal aliada cuando deba dividir una cuenta o un cargo en varias partes, una situación frecuente en la operación diaria de los hoteles.
 
-    .row.justify-content-center.align-items-stretch.mb-4
-      .col-lg-6
-        .p-4.py-3.rounded-4.bg-img.h-100
-          p.mb-0 Esta operación será su principal aliado cuando se le presente el caso de tener dividir una cuenta o un cargo en varias partes. Esta es una situación frecuente en la operación diaria de los hoteles.
-      .col-lg-6
-        .p-4.py-3.rounded-4.bg-img.h-100
-          p.mb-0 Aunque los registros contables se realicen en un sistema PMS estas operaciones básicas le servirán para la validación y el control de los registros, para realizar los arqueos y cierres de movimiento. Se sugiere tenerlas muy en cuenta si no se tiene acceso a sistemas computarizados.
+    .p-4.rounded-5.bg-secundario-s5.mb-4
+      p.mb-0 Aunque los registros contables se realicen en un sistema PMS estas operaciones básicas le servirán para la validación y el control de los registros, para realizar los arqueos y cierres de movimiento. Se sugiere tenerlas muy en cuenta si no se tiene acceso a sistemas computarizados.
 
     p.mb-4 #[strong Porcentajes:] aprender a calcular porcentajes, le será de gran utilidad para dividir cuentas en partes desiguales. Esta operación es relativa a la proporcionalidad matemática y se puede calcular por medio de la regla de tres.
 
